@@ -1,0 +1,133 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+#h1 { 
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+
+
+
+}
+;
+   
+    @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+#h2 {
+
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+    
+  
+
+
+
+}
+;
+ @import url('https://fonts.googleapis.com/css2?family=Caacupe+One&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    #p {
+         font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+.texto-com-borda {
+  font-size: 40px;
+  color: white; 
+  -webkit-text-stroke-width: 2px; 
+  -webkit-text-stroke-color: black; 
+}
+   
+    } 
+    ;
+    @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+#h3 {
+
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+
+}
+;
+ @import url('https://fonts.googleapis.com/css2?family=Caacupe+One&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    #p {
+         font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+
+.texto-com-borda {
+  font-size: 40px;
+  color: white; /* Cor de preenchimento do texto */
+  -webkit-text-stroke-width: 2px; /* Espessura da borda */
+  -webkit-text-stroke-color: black; /* Cor da borda */
+}
+    } 
+    ;
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+#h4 {
+
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+
+}
+;
+ @import url('https://fonts.googleapis.com/css2?family=Caacupe+One&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    #p {
+         font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+   .texto-com-borda {
+  font-size: 40px;
+  color: white; /* Cor de preenchimento do texto */
+  -webkit-text-stroke-width: 2px; /* Espessura da borda */
+  -webkit-text-stroke-color: black; /* Cor da borda */
+}
+
+    } 
+    ;
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+#strong { 
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+    }
+    ;
+    @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+#p {
+
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+  .texto-com-borda {
+  font-size: 40px;
+  color: rgb(15, 3, 3); /* Cor de preenchimento do texto */
+  -webkit-text-stroke-width: 2px; /* Espessura da borda */
+  -webkit-text-stroke-color: black; /* Cor da borda */
+}
+
+
+}
+;
+
+
